@@ -1,0 +1,51 @@
+[0.009s] Invoking command in '/home/jiaxintang/桌面/nav/build/sam_bot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/桌面/nav/sam_bot_description -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/桌面/nav/install/sam_bot_description
+[0.058s] -- The C compiler identification is GNU 11.4.0
+[0.108s] -- The CXX compiler identification is GNU 11.4.0
+[0.116s] -- Detecting C compiler ABI info
+[0.180s] -- Detecting C compiler ABI info - done
+[0.185s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.185s] -- Detecting C compile features
+[0.185s] -- Detecting C compile features - done
+[0.187s] -- Detecting CXX compiler ABI info
+[0.266s] -- Detecting CXX compiler ABI info - done
+[0.271s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.271s] -- Detecting CXX compile features
+[0.271s] -- Detecting CXX compile features - done
+[0.274s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.395s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.469s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.531s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.531s] -- Added test 'lint_cmake' to check CMake code style
+[0.532s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.533s] -- Added test 'xmllint' to check XML markup files
+[0.534s] -- Configuring done
+[0.536s] -- Generating done
+[0.538s] -- Build files have been written to: /home/jiaxintang/桌面/nav/build/sam_bot_description
+[0.542s] Invoked command in '/home/jiaxintang/桌面/nav/build/sam_bot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/桌面/nav/sam_bot_description -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/桌面/nav/install/sam_bot_description
+[0.543s] Invoking command in '/home/jiaxintang/桌面/nav/build/sam_bot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/桌面/nav/build/sam_bot_description -- -j16 -l16
+[0.584s] Invoked command in '/home/jiaxintang/桌面/nav/build/sam_bot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/桌面/nav/build/sam_bot_description -- -j16 -l16
+[0.594s] Invoking command in '/home/jiaxintang/桌面/nav/build/sam_bot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/桌面/nav/build/sam_bot_description
+[0.603s] -- Install configuration: ""
+[0.603s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/src
+[0.603s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/src/description
+[0.603s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/src/description/sam_bot_description.urdf
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/launch
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/launch/display.launch.py
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/rviz
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/rviz/config.rviz
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/ament_index/resource_index/package_run_dependencies/sam_bot_description
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/ament_index/resource_index/parent_prefix_path/sam_bot_description
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/environment/ament_prefix_path.sh
+[0.604s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/environment/ament_prefix_path.dsv
+[0.605s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/environment/path.sh
+[0.605s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/environment/path.dsv
+[0.605s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/local_setup.bash
+[0.605s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/local_setup.sh
+[0.605s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/local_setup.zsh
+[0.605s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/local_setup.dsv
+[0.606s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/package.dsv
+[0.606s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/ament_index/resource_index/packages/sam_bot_description
+[0.606s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/cmake/sam_bot_descriptionConfig.cmake
+[0.606s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/cmake/sam_bot_descriptionConfig-version.cmake
+[0.606s] -- Installing: /home/jiaxintang/桌面/nav/install/sam_bot_description/share/sam_bot_description/package.xml
+[0.608s] Invoked command in '/home/jiaxintang/桌面/nav/build/sam_bot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/桌面/nav/build/sam_bot_description
