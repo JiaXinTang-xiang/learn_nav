@@ -1,6 +1,0 @@
-Invoking command in '/home/jiaxintang/桌面/nav/build/sam_bot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/桌面/nav/sam_bot_description -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/桌面/nav/install/sam_bot_description
-Invoked command in '/home/jiaxintang/桌面/nav/build/sam_bot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/jiaxintang/桌面/nav/sam_bot_description -DCMAKE_INSTALL_PREFIX=/home/jiaxintang/桌面/nav/install/sam_bot_description
-Invoking command in '/home/jiaxintang/桌面/nav/build/sam_bot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/桌面/nav/build/sam_bot_description -- -j16 -l16
-Invoked command in '/home/jiaxintang/桌面/nav/build/sam_bot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/jiaxintang/桌面/nav/build/sam_bot_description -- -j16 -l16
-Invoking command in '/home/jiaxintang/桌面/nav/build/sam_bot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/桌面/nav/build/sam_bot_description
-Invoked command in '/home/jiaxintang/桌面/nav/build/sam_bot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/jiaxintang/桌面/nav/build/sam_bot_description
